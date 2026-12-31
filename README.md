@@ -2,24 +2,27 @@
 
 # Hi, I'm Said Moreno
 
-Engineering student and aspiring software developer
-based in Mexico.
+Technology and Software Development Engineering
+student based in Mexico.
 
 ## About me
 
-- Interested in software development and game development.
+- Interested in cybersecurity, IA, development and games.
 - Experience building projects with UEFN and Verse.
-- Currently learning Python, C++, Git and Linux.
-- Interested in Software QA and Frontend Development.
+- Currently learning Python, C++, Git, Linux, cybersecurity and machine learning.
 - Open to remote internships and junior opportunities.
 
-## Featured Projects
+## 🚀 Featured Projects
 
 - Olympus — UEFN multiplayer game.
 - Ford-Fulkerson — Maximum flow algorithm.
-- EcoQuest — Environmental platform prototype.
+
+## 🎯 Career Goals
+
+Currently seeking internship and entry-level opportunities
+in the technology industry.
 
 ## Contact
 
-- LinkedIn: [Your profile]
-- Email: [Your email]
+- Email: denestroyer@outlook.com
+  
